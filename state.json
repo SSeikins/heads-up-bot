@@ -1,12 +1,7 @@
 {
- "digest": [
-  "\u2139\ufe0f <b>php.net</b>: phpday 2027 - Call for Papers\n<a href=\"https://www.php.net/conferences/index.php?view=cfps#2026-11-26-1\">link</a>",
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-120705 \u2014 OSGeo GeoServer XML Injection Vulnerability\nActively exploited. OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored quer\u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-120705\">link</a>",
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-129243 \u2014 OSGeo GeoServer Incorrect Authorization Vulnerability\nActively exploited. GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-1292\u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-129243\">link</a>",
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-136716 \u2014 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability\nActively exploited. Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136716\">link</a>"
- ],
- "last_digest": "2026-11-27",
- "last_run": "2026-11-28T04:18:37Z",
+ "digest": [],
+ "last_digest": "2026-11-28",
+ "last_run": "2026-11-28T13:20:46Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-11-28",
