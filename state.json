@@ -1,7 +1,7 @@
 {
  "digest": [],
  "last_digest": "2026-11-29",
- "last_run": "2026-11-29T10:24:21Z",
+ "last_run": "2026-11-29T18:50:41Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-11-29",
@@ -2928,7 +2928,7 @@
    "seeded": true
   },
   "NVD": {
-   "fails": 1,
+   "fails": 0,
    "seeded": true
   },
   "php.net": {
