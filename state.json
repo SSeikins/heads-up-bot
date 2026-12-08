@@ -1,7 +1,9 @@
 {
- "digest": [],
+ "digest": [
+  "\u2139\ufe0f <b>Cloudflare</b>: Unable to Change CNI Configuration [minor, monitoring]\nA fix has been implemented and we are monitoring the results.\n<a href=\"https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc\">link</a>"
+ ],
  "last_digest": "2026-12-08",
- "last_run": "2026-12-08T08:46:36Z",
+ "last_run": "2026-12-08T20:58:35Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-08",
@@ -2851,6 +2853,7 @@
   "sp:Cloudflare:nbyxn84kvb6o:resolved": "2026-11-03",
   "sp:Cloudflare:nkg8k3b47m44": "2026-12-05",
   "sp:Cloudflare:nkg8k3b47m44:resolved": "2026-12-06",
+  "sp:Cloudflare:nmqedpx9x5rc": "2026-12-08",
   "sp:Cloudflare:no721jcnlrbh": "2026-11-24",
   "sp:Cloudflare:no721jcnlrbh:resolved": "2026-11-25",
   "sp:Cloudflare:o8s8o1hjhjmi": "2026-12-06",
@@ -2924,6 +2927,11 @@
      "level": "info",
      "title": "Changes to Cloudflare Workers are not producing Event Subscription events [minor, investigating]",
      "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
+    },
+    "sp:Cloudflare:nmqedpx9x5rc": {
+     "level": "info",
+     "title": "Unable to Change CNI Configuration [minor, monitoring]",
+     "url": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc"
     }
    },
    "seeded": true
