@@ -1,14 +1,7 @@
 {
- "digest": [
-  "\u2139\ufe0f <b>php.net</b>: Balcan PHP 2027\n<a href=\"https://www.php.net/conferences/index.php#2026-12-08-1\">link</a>",
-  "\u2139\ufe0f <b>CERT.LV</b>: Latvia and Canada strengthen cybersecurity cooperation: CERT.LV shares expertise at international forum in Ottawa\nA CERT.LV delegation has concluded an intensive working visit to Canada, participating in the international cybersecurity forum INCYBER Forum Canada 2026 and meeting with Canada's leading cybersecurity and defence institutions.\n<a href=\"https://cert.lv/en/2026/12/latvia-and-canada-strengthen-cybersecurity-cooperation-cert-lv-shares-expertise-at-international-forum-in-ottawa\">link</a>",
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-136858 \u2014 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability\nActively exploited. JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept bui\u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136858\">link</a>",
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-147577 \u2014 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability\nActively exploited. Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147577\">link</a>",
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-0342 \u2014 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability\nActively exploited. Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-0342\">link</a>",
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-105519 \u2014 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability\nActively exploited. Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configurat\u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-105519\">link</a>"
- ],
- "last_digest": "2026-12-10",
- "last_run": "2026-12-11T01:57:16Z",
+ "digest": [],
+ "last_digest": "2026-12-11",
+ "last_run": "2026-12-11T17:58:37Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-11",
@@ -50,6 +43,7 @@
   "feed:Docker:https://www.dockerstatus.com//incidents/01M6F6JFDP4FBPDRBACCEJRPGG": "2026-12-11",
   "feed:Docker:https://www.dockerstatus.com//incidents/01M6M84BZBQ71SPV2BJ91GEP7D": "2026-12-11",
   "feed:Docker:https://www.dockerstatus.com//incidents/01M9H3BY4CNZA2EE81TMDGBV6C": "2026-12-11",
+  "feed:Docker:https://www.dockerstatus.com//incidents/01M9H3BY4CNZA2EE81TMDGBV6C:resolved": "2026-12-11",
   "feed:GitLab:6accc4ce0150df057308172a": "2026-10-31",
   "feed:GitLab:6accc4ce0150df057308172a:resolved": "2026-10-31",
   "feed:GitLab:6acdd94de3aa7005ae52c614": "2026-11-03",
