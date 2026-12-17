@@ -4,10 +4,11 @@
   "\u2139\ufe0f <b>Cloudflare</b>: Increased HTTP Response Times [minor, investigating]\nCloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times. Additionally, some R2 requests may fail with a 409 status code. We are working to\u2026\n<a href=\"https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5\">link</a>",
   "\u2139\ufe0f <b>php.net</b>: PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!\n<a href=\"https://www.php.net/index.php#2026-12-17-1\">link</a>",
   "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-151754 \u2014 Barracuda Email Security Gateway OS Command Injection Vulnerability\nActively exploited. Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-151754\">link</a>",
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-154269 \u2014 Drupal Core Missing Authorization Vulnerability\nActively exploited. Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be res\u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-154269\">link</a>"
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-154269 \u2014 Drupal Core Missing Authorization Vulnerability\nActively exploited. Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be res\u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-154269\">link</a>",
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-133146 \u2014 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability\nActively exploited. Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service regist\u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133146\">link</a>"
  ],
  "last_digest": "2026-12-17",
- "last_run": "2026-12-17T18:44:29Z",
+ "last_run": "2026-12-17T22:36:21Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-17",
@@ -82,7 +83,9 @@
   "feed:GitLab:6b234877f1c08f03d09487d2": "2026-12-17",
   "feed:GitLab:6b234877f1c08f03d09487d2:resolved": "2026-12-17",
   "feed:GitLab:6b23f477998cda03d3c9e001": "2026-12-17",
+  "feed:GitLab:6b23f477998cda03d3c9e001:resolved": "2026-12-17",
   "feed:GitLab:6b2421f0acadee03d2af99d3": "2026-12-17",
+  "feed:GitLab:6b2421f0acadee03d2af99d3:resolved": "2026-12-17",
   "kev:CVE-2002-0367": "2026-12-17",
   "kev:CVE-2004-0210": "2026-12-17",
   "kev:CVE-2004-1464": "2026-12-17",
@@ -1726,6 +1729,7 @@
   "kev:CVE-2026-131914": "2026-12-17",
   "kev:CVE-2026-132165": "2026-12-17",
   "kev:CVE-2026-132224": "2026-12-17",
+  "kev:CVE-2026-133146": "2026-12-17",
   "kev:CVE-2026-133275": "2026-12-17",
   "kev:CVE-2026-133303": "2026-12-17",
   "kev:CVE-2026-133311": "2026-12-17",
@@ -3020,7 +3024,7 @@
    "seeded": true
   },
   "NVD": {
-   "fails": 1,
+   "fails": 0,
    "seeded": true
   },
   "php.net": {
