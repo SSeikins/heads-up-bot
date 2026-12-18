@@ -1,7 +1,9 @@
 {
- "digest": [],
+ "digest": [
+  "\u2139\ufe0f <b>Cloudflare</b>: Incorrect geo location for some Cloudflare WARP users [minor, investigating]\nCloudflare is investigating issues with customers using Cloudflare WARP dedicated egress IPs being incorrectly geolocated by some third party services.\n<a href=\"https://www.cloudflarestatus.com/incidents/qknwl1v68721\">link</a>"
+ ],
  "last_digest": "2026-12-18",
- "last_run": "2026-12-18T07:25:22Z",
+ "last_run": "2026-12-18T14:19:15Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-18",
@@ -2918,6 +2920,7 @@
   "sp:Cloudflare:p99730j8ttvg:resolved": "2026-12-17",
   "sp:Cloudflare:pnfv9wfy2q4y": "2026-11-23",
   "sp:Cloudflare:pnfv9wfy2q4y:resolved": "2026-11-23",
+  "sp:Cloudflare:qknwl1v68721": "2026-12-18",
   "sp:Cloudflare:qwrtvb4jfvk7": "2026-10-22",
   "sp:Cloudflare:qwrtvb4jfvk7:resolved": "2026-10-23",
   "sp:Cloudflare:r4mz367vddi7": "2026-10-29",
@@ -2990,6 +2993,11 @@
      "level": "info",
      "title": "Increased HTTP Response Times [minor, investigating]",
      "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5"
+    },
+    "sp:Cloudflare:qknwl1v68721": {
+     "level": "info",
+     "title": "Incorrect geo location for some Cloudflare WARP users [minor, investigating]",
+     "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
     }
    },
    "seeded": true
