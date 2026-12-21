@@ -1,9 +1,7 @@
 {
- "digest": [
-  "\u2139\ufe0f <b>Cloudflare</b>: Resolved: Network Performance Issues in S\u00e3o Paulo, Brazil [minor, investigating]\n<a href=\"https://www.cloudflarestatus.com/incidents/1se6byabmz0c\">link</a>"
- ],
- "last_digest": "2026-12-20",
- "last_run": "2026-12-21T01:23:08Z",
+ "digest": [],
+ "last_digest": "2026-12-21",
+ "last_run": "2026-12-21T07:38:08Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-21",
