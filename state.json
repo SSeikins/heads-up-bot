@@ -1,7 +1,7 @@
 {
  "digest": [],
  "last_digest": "2026-12-23",
- "last_run": "2026-12-23T10:56:40Z",
+ "last_run": "2026-12-23T17:50:51Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-23",
@@ -45,6 +45,7 @@
   "feed:Docker:https://www.dockerstatus.com//incidents/01M9KC1X3Z86YMGS7KVGSGKAMM": "2026-12-23",
   "feed:Docker:https://www.dockerstatus.com//incidents/01M9KC1X3Z86YMGS7KVGSGKAMM:resolved": "2026-12-23",
   "feed:Docker:https://www.dockerstatus.com//incidents/01MA714A0PH2BESQCYTTX25755": "2026-12-23",
+  "feed:Docker:https://www.dockerstatus.com//incidents/01MA714A0PH2BESQCYTTX25755:resolved": "2026-12-23",
   "feed:GitLab:6accc4ce0150df057308172a": "2026-10-31",
   "feed:GitLab:6accc4ce0150df057308172a:resolved": "2026-10-31",
   "feed:GitLab:6acdd94de3aa7005ae52c614": "2026-11-03",
