@@ -1,7 +1,12 @@
 {
- "digest": [],
+ "digest": [
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-156442 \u2014 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability\nActively exploited. Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-156442\">link</a>",
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-156441 \u2014 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability\nActively exploited. Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-156441\">link</a>",
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-125615 \u2014 Six Apart Movable Type OS Command Injection Vulnerability\nActively exploited. Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-125615\">link</a>",
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-144980 \u2014 Six Apart Movable Type Observable Discrepancy Vulnerability\nActively exploited. Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-144980\">link</a>"
+ ],
  "last_digest": "2026-12-23",
- "last_run": "2026-12-23T17:50:51Z",
+ "last_run": "2026-12-23T22:26:34Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-23",
@@ -1711,6 +1716,7 @@
   "kev:CVE-2026-124194": "2026-12-23",
   "kev:CVE-2026-125160": "2026-12-23",
   "kev:CVE-2026-125350": "2026-12-23",
+  "kev:CVE-2026-125615": "2026-12-23",
   "kev:CVE-2026-12569": "2026-12-23",
   "kev:CVE-2026-1281": "2026-12-23",
   "kev:CVE-2026-129243": "2026-12-23",
@@ -1739,6 +1745,7 @@
   "kev:CVE-2026-142383": "2026-12-23",
   "kev:CVE-2026-142748": "2026-12-23",
   "kev:CVE-2026-144435": "2026-12-23",
+  "kev:CVE-2026-144980": "2026-12-23",
   "kev:CVE-2026-145459": "2026-12-23",
   "kev:CVE-2026-145693": "2026-12-23",
   "kev:CVE-2026-145705": "2026-12-23",
@@ -1758,6 +1765,8 @@
   "kev:CVE-2026-155111": "2026-12-23",
   "kev:CVE-2026-155112": "2026-12-23",
   "kev:CVE-2026-155117": "2026-12-23",
+  "kev:CVE-2026-156441": "2026-12-23",
+  "kev:CVE-2026-156442": "2026-12-23",
   "kev:CVE-2026-1603": "2026-12-23",
   "kev:CVE-2026-16232": "2026-12-23",
   "kev:CVE-2026-16812": "2026-12-23",
