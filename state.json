@@ -1,7 +1,12 @@
 {
- "digest": [],
+ "digest": [
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-161211 \u2014 Validator Nu.Validator Improper Control of Generation of Code Vulnerability\nActively exploited. Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker \u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-161211\">link</a>",
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-52728 \u2014 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability\nActively exploited. pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server \u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-52728\">link</a>",
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2020-15175 \u2014 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability\nActively exploited. Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files incl\u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2020-15175\">link</a>",
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-149358 \u2014 CAREL boss Supervisors Use of Weak Credentials Vulnerability\nActively exploited. CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and \u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149358\">link</a>"
+ ],
  "last_digest": "2026-12-29",
- "last_run": "2026-12-29T16:01:44Z",
+ "last_run": "2026-12-29T22:10:23Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-29",
@@ -683,6 +688,7 @@
   "kev:CVE-2020-14882": "2026-12-29",
   "kev:CVE-2020-14883": "2026-12-29",
   "kev:CVE-2020-15069": "2026-12-29",
+  "kev:CVE-2020-15175": "2026-12-29",
   "kev:CVE-2020-15415": "2026-12-29",
   "kev:CVE-2020-15505": "2026-12-29",
   "kev:CVE-2020-15999": "2026-12-29",
@@ -1750,6 +1756,7 @@
   "kev:CVE-2026-146879": "2026-12-29",
   "kev:CVE-2026-146888": "2026-12-29",
   "kev:CVE-2026-147577": "2026-12-29",
+  "kev:CVE-2026-149358": "2026-12-29",
   "kev:CVE-2026-151754": "2026-12-29",
   "kev:CVE-2026-152070": "2026-12-29",
   "kev:CVE-2026-152079": "2026-12-29",
@@ -1764,6 +1771,7 @@
   "kev:CVE-2026-156441": "2026-12-29",
   "kev:CVE-2026-156442": "2026-12-29",
   "kev:CVE-2026-1603": "2026-12-29",
+  "kev:CVE-2026-161211": "2026-12-29",
   "kev:CVE-2026-16232": "2026-12-29",
   "kev:CVE-2026-16812": "2026-12-29",
   "kev:CVE-2026-1731": "2026-12-29",
@@ -1861,6 +1869,7 @@
   "kev:CVE-2026-49869": "2026-12-29",
   "kev:CVE-2026-50522": "2026-12-29",
   "kev:CVE-2026-50751": "2026-12-29",
+  "kev:CVE-2026-52728": "2026-12-29",
   "kev:CVE-2026-5281": "2026-12-29",
   "kev:CVE-2026-52910": "2026-12-29",
   "kev:CVE-2026-53266": "2026-12-29",
