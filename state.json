@@ -1,11 +1,7 @@
 {
- "digest": [
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-152654 \u2014 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability\nActively exploited. SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when S\u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-152654\">link</a>",
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-139968 \u2014 Six Apart Movable Type Code Injection Vulnerability\nActively exploited. Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-139968\">link</a>",
-  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-155261 \u2014 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability\nActively exploited. Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible \u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155261\">link</a>"
- ],
- "last_digest": "2026-12-28",
- "last_run": "2026-12-29T00:48:15Z",
+ "digest": [],
+ "last_digest": "2026-12-29",
+ "last_run": "2026-12-29T07:46:18Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-29",
