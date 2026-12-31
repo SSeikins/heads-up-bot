@@ -1,7 +1,9 @@
 {
- "digest": [],
+ "digest": [
+  "\u2139\ufe0f <b>CISA KEV</b>: CVE-2026-160777 \u2014 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability\nActively exploited. Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database\u2026\n<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-160777\">link</a>"
+ ],
  "last_digest": "2026-12-31",
- "last_run": "2026-12-31T11:36:53Z",
+ "last_run": "2026-12-31T19:01:49Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/05/cert-lv-activity-review-q1-2025": "2026-11-01",
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-31",
@@ -1771,6 +1773,7 @@
   "kev:CVE-2026-160616": "2026-12-31",
   "kev:CVE-2026-160618": "2026-12-31",
   "kev:CVE-2026-160619": "2026-12-31",
+  "kev:CVE-2026-160777": "2026-12-31",
   "kev:CVE-2026-161211": "2026-12-31",
   "kev:CVE-2026-16232": "2026-12-31",
   "kev:CVE-2026-16812": "2026-12-31",
