@@ -1,7 +1,9 @@
 {
- "digest": [],
+ "digest": [
+  "\u2139\ufe0f <b>Cloudflare</b>: Elevated R2 Latency [minor, monitoring]\nA fix has been implemented and we are monitoring the results.\n<a href=\"https://www.cloudflarestatus.com/incidents/j3evxpmhjttq\">link</a>"
+ ],
  "last_digest": "2027-01-01",
- "last_run": "2027-01-01T15:57:44Z",
+ "last_run": "2027-01-01T22:07:03Z",
  "seen": {
   "certlv:https://cert.lv/en/2025/07/seventh-threat-hunting-surge-is-concluded": "2026-12-31",
   "certlv:https://cert.lv/en/2025/08/cert-lv-activity-review-q2-2025": "2027-01-01",
@@ -2909,6 +2911,7 @@
   "sp:Cloudflare:hbkppuwxmyjw:resolved": "2026-12-23",
   "sp:Cloudflare:iysf3fasf7wn": "2026-11-20",
   "sp:Cloudflare:iysf3fasf7wn:resolved": "2026-11-21",
+  "sp:Cloudflare:j3evxpmhjttq": "2027-01-01",
   "sp:Cloudflare:kd9clyqk8rp5": "2026-12-17",
   "sp:Cloudflare:kd9clyqk8rp5:resolved": "2026-12-18",
   "sp:Cloudflare:ljrvdciu7syf": "2026-11-19",
@@ -2981,6 +2984,11 @@
   "Cloudflare": {
    "fails": 0,
    "open": {
+    "sp:Cloudflare:j3evxpmhjttq": {
+     "level": "info",
+     "title": "Elevated R2 Latency [minor, monitoring]",
+     "url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq"
+    },
     "sp:Cloudflare:qknwl1v68721": {
      "level": "info",
      "title": "Incorrect geo location for some Cloudflare WARP users [minor, investigating]",
